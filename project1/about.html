@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+    About Us Page - TechHive Company
+    Authors: Nguyen Duy Anh (SWH03179), Tran Anh Tuan (SWD00440)
+    Created: October 2025
+    Purpose: Display team information, skills, and demographics
+    Table structure with merged cells demonstrates HTML table techniques
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about our team - TechVision Group members, skills, and interests">
+    <title>About Our Team | TechVision</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+
+<body>
+    <header>
+    <nav aria-label="Main navigation">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+          <path fill="#fff" d="M80.139 103.801H47.715V55.703H30.227V23.282h67.4v32.421H80.139v48.098zm-28.424-4h24.424V51.703h17.488V27.282h-59.4v24.421h17.488v48.098zM0 23.279h5.362v4H0zM9.901 23.279h5.363v4H9.901zM19.799 23.279h5.364v4h-5.364zM102.838 23.279h5.363v4h-5.363zM112.736 23.279h5.363v4h-5.363zM122.637 23.279H128v4h-5.363zM76.139 3.551h4v5.363h-4zM76.139 13.452h4v5.364h-4z"/>
+          <g><path fill="#fff" d="M47.715 3.551h4v5.363h-4zM47.715 13.452h4v5.364h-4z"/></g>
+          <g><path fill="#fff" d="M76.139 109.186h4v5.365h-4zM76.139 119.086h4v5.363h-4z"/></g>
+          <g><path fill="#fff" d="M47.715 109.186h4v5.365h-4zM47.715 119.086h4v5.363h-4z"/></g>
+          <g><path fill="#fff" d="M0 51.703h5.362v4H0zM9.901 51.703h5.363v4H9.901zM19.799 51.703h5.364v4h-5.364z"/></g>
+          <g><path fill="#fff" d="M102.838 51.703h5.363v4h-5.363zM112.736 51.703h5.363v4h-5.363zM122.637 51.703H128v4h-5.363z"/></g>
+        </svg>
+        <a href="mailto:info@techhive.com.au" class="company-name">TechHive</a>
+      </div>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./jobs.html">Careers</a></li>
+        <li><a href="./apply.html">Apply Now</a></li>
+        <li><a href="./about.html" aria-current="page">About Us</a></li>
+      </ul>
+    </nav>
+    </header>
+
+    <main>
+        <h1>About Our Team</h1>
+
+        <!-- Group Information Section -->
+        <section id="group-info">
+            <h2>Team Overview</h2>
+            <div class="group-details">
+                <h3>TechHive Development Team</h3>
+
+                <!-- Nested List for Class Information -->
+                <section class="academic-info">
+                    <h4>Academic Details</h4>
+                    <ul>
+                        <li>Class Schedule:
+                            <ul>
+                                <li>Day: Wednesday</li>
+                                <li>Time: 2:00 PM - 4:00 PM</li>
+                                <li>Location: Building 10, Room 205</li>
+                            </ul>
+                        </li>
+                        <li>Student IDs:
+                            <ul>
+                                <li>SWH03179 - Nguyen Duy Anh</li>
+                                <li>SWD00440 - Tran Anh Tuan</li>
+                            </ul>
+                        </li>
+                        <li>Tutor: Dr. SigmaSkibidi</li>
+                        <li>Course: Bachelor of Computer Science</li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <!-- Group Photo -->
+        <figure id="group-photo">
+            <img src="../styles/images/group.jpg" alt="TechVision team members collaborating in a modern office space"
+                width="800" height="450">
+            <figcaption>Our TechHive team working together on innovative web solutions</figcaption>
+        </figure>
+
+        <!-- Project Contributions -->
+        <section id="contributions">
+            <h2>Project Contributions</h2>
+            <dl>
+                <dt>Nguyen Duy Anh</dt>
+                <dd>Front-end development, HTML5 structure, CSS styling, and form validation implementation</dd>
+
+                <dt>Tran Anh Tuan</dt>
+                <dd>Front-end development, HTML5 structure, CSS styling, and form validation implementation</dd>
+
+            </dl>
+        </section>
+
+        <!-- Team Skills and Experience -->
+        <section id="team-skills">
+            <h2>Team Skills & Expertise</h2>
+            <div class="skills-grid">
+                <section class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>HTML5/CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>SQL</li>
+                    </ul>
+                </section>
+
+                <section class="skill-category">
+                    <h3>Frameworks & Tools</h3>
+                    <ul>
+                        <li>React.js</li>
+                        <li>Vue.js</li>
+                        <li>Node.js</li>
+                        <li>Git & GitHub</li>
+                        <li>Figma</li>
+                    </ul>
+                </section>
+
+                <section class="skill-category">
+                    <h3>Areas of Expertise</h3>
+                    <ul>
+                        <li>Responsive Web Design</li>
+                        <li>Accessibility (WCAG)</li>
+                        <li>Database Management</li>
+                        <li>Agile Methodology</li>
+                        <li>User Experience Design</li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <!-- Team Interests Table -->
+        <section id="team-interests">
+            <h2>Team Interests & Hobbies</h2>
+            <table>
+                <caption>Our Team's Personal Interests and Favorite Media</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Team Member</th>
+                        <th scope="col">Hobbies</th>
+                        <th scope="col">Favorite Books</th>
+                        <th scope="col">Favorite Music</th>
+                        <th scope="col">Favorite Films</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" rowspan="2">Tran Anh Tuan</th>
+                        <td>Photography, Hiking</td>
+                        <td rowspan="2">"Clean Code" by Robert Martin</td>
+                        <td>Indie Folk</td>
+                        <td>The Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>Yoga, Cooking</td>
+                        <td>Classical</td>
+                        <td>Inception</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="2">Nguyen Duy Anh</th>
+                        <td>Painting, Travel</td>
+                        <td>"Design of Everyday Things"</td>
+                        <td rowspan="2">Bollywood, Pop</td>
+                        <td>Spirited Away</td>
+                    </tr>
+                    <tr>
+                        <td>Blogging, Dance</td>
+                        <td>"Don't Make Me Think"</td>
+                        <td>Parasite</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Demographic Information -->
+        <section id="demographics">
+            <h2>Team Background</h2>
+            <div class="demographic-grid">
+                <section class="demographic-info">
+                    <h3>Hometowns</h3>
+                    <ul>
+                        <li><strong>Duy Anh:</strong> Melbourne, Victoria - Known for its coffee culture and laneway art
+                        </li>
+                        <li><strong>Anh Tuan:</strong> Mumbai, India - A bustling metropolitan city with rich cultural
+                            heritage</li>
+                    </ul>
+                </section>
+
+                <section class="demographic-info">
+                    <h3>Cultural Background</h3>
+                    <ul>
+                        <li>Multicultural team with diverse perspectives</li>
+                        <li>Fluent in 6 languages combined</li>
+                        <li>Experience working in international environments</li>
+                        <li>Strong understanding of global design principles</li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <!-- Career Goals -->
+        <aside id="career-goals">
+            <h2>Our Collective Vision</h2>
+            <p>As a team, we're passionate about creating web solutions that are:</p>
+            <ul>
+                <li><strong>Accessible:</strong> Ensuring everyone can use our products</li>
+                <li><strong>Innovative:</strong> Pushing the boundaries of web technology</li>
+                <li><strong>User-Centric:</strong> Designing with real people in mind</li>
+                <li><strong>Sustainable:</strong> Building products that stand the test of time</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechHive. All rights reserved.</p>
+        <address>
+            Contact us at: <a href="mailto:careers@techvision.com">careers@techvision.com</a>
+        </address>
+        <p>
+        <a href="https://github.com/tat2912/COS10026-Project-Part-1"
+          target="_blank" rel="noopener">GitHub Repository</a>
+        | 
+        <a href="https://skr1ptk1dd13.atlassian.net/jira/software/projects/AC/boards/34?atlOrigin=eyJpIjoiMDQxMDdiYmY5NmNjNGE0MWJlZTI0YzYyZjgwZmM2Y2IiLCJwIjoiaiJ9"
+          target="_blank" rel="noopener">Jira Project</a>
+        </p>
+    </footer>
+</body>
+
+</html>
